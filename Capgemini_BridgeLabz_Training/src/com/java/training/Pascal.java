@@ -11,9 +11,10 @@ public class Pascal {
 				}else {
 					arr[i][j] = arr[i - 1][j - 1] + arr[i - 1][j];
 				}
-				System.out.print(arr[i][j] + " ");			}
+				System.out.print(arr[i][j] + " ");
+				}
+			System.out.println();
 		}
-		System.out.println();
 	}
 
 }
